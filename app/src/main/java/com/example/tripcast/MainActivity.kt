@@ -32,6 +32,11 @@ import com.example.tripcast.ui.theme.tripcastTheme
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+
+        val context = this
+        val uid = "user123"
+        com.example.tripcast.firebase.FirebaseTripFetcher.checkWeatherAndNotify(context, uid)
+
         setContent {
             tripcastTheme {
                 Surface(

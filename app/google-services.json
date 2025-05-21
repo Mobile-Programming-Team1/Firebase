@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "416417704747",
+    "project_id": "tripcast-8c2ec",
+    "storage_bucket": "tripcast-8c2ec.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:416417704747:android:69e4123992fc1b5818336e",
+        "android_client_info": {
+          "package_name": "com.example.tripcast"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDnqNUjievz6gJNyQePD0vQlFdBzn0RdPY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
