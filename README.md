@@ -1,7 +1,5 @@
 # TripCast — Firebase連携の初期実装
 
-[日本語版 README](./README.ja.md)
-
 旅行計画と天気通知の連携を検証するためのAndroidアプリのプロトタイプです。Firebase Cloud Firestoreへの旅行データ保存・取得と、天気情報の差分に応じたAndroidローカル通知を実装しています。
 
 > ※ 本リポジトリは開発当時の成果物を紹介するものです。外部APIやクラウドサービスの稼働状況によっては、現在そのまま動作しない場合があります。
@@ -64,4 +62,4 @@ flowchart TD
 ## 関連リポジトリ
 
 - [TripCast 本体](https://github.com/Mobile-Programming-Team1/TripCast)
-- [Weather API Backend](https://github.com/Mobile-Programming-Team1/weather-api-backend/blob/main/README.ja.md)
+- [Weather API Backend](https://github.com/Mobile-Programming-Team1/weather-api-backend/blob/main/README.md)
